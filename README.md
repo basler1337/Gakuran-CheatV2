@@ -1,1 +1,1 @@
-# Gakuran-Reroll
+# Gakuran-cheat
